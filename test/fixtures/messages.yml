@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  user: one
+  encrypted_content: MyText
+  encryption_metadata: 
+  viewed_at: 2026-03-06 11:52:40
+  expires_at: 2026-03-06 11:52:40
+
+two:
+  user: two
+  encrypted_content: MyText
+  encryption_metadata: 
+  viewed_at: 2026-03-06 11:52:40
+  expires_at: 2026-03-06 11:52:40
