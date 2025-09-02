@@ -1,0 +1,12 @@
+# Solid Queue recurring job schedule
+# See https://github.com/rails/solid_queue#recurring-tasks
+
+production:
+  message_cleanup:
+    class: MessageCleanupJob
+    schedule: every hour
+
+development:
+  message_cleanup:
+    class: MessageCleanupJob
+    schedule: every hour
