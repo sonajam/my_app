@@ -11,4 +11,18 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   root "pages#home"
+
+  # Authentication
+  get    "/signup", to: "users#new",        as: :signup
+  post   "/signup", to: "users#create"
+  get    "/login",  to: "sessions#new",     as: :login
+  post   "/login",  to: "sessions#create"
+  delete "/logout", to: "sessions#destroy", as: :logout
+
+  # Dashboard (protected)
+  get "/dashboard", to: "dashboard#index", as: :dashboard
+
+  # Messages
+  resources :messages, only: [ :create, :destroy ]
+  get "/m/:slug", to: "messages#show", as: :view_message
 end
