@@ -23,6 +23,6 @@ Rails.application.routes.draw do
   get "/dashboard", to: "dashboard#index", as: :dashboard
 
   # Messages
-  resources :messages, only: [ :create, :destroy ]
+  resources :messages, only: [ :new, :create, :destroy ]
   get "/m/:slug", to: "messages#show", as: :view_message
 end
