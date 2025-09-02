@@ -21,6 +21,12 @@ class Message < ApplicationRecord
     !viewed? && !expired?
   end
 
+  def status
+    return "viewed"  if viewed?
+    return "expired" if expired?
+    "active"
+  end
+
   private
 
   def generate_slug
