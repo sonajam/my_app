@@ -4,7 +4,10 @@ import { createRoot } from 'react-dom/client'
 
 // Import all pages
 const pages = {
-  'Home': () => import('./Pages/Home.jsx'),
+  'Home':           () => import('./Pages/Home.jsx'),
+  'Auth/Signup':    () => import('./Pages/Auth/Signup.jsx'),
+  'Auth/Login':     () => import('./Pages/Auth/Login.jsx'),
+  'Dashboard':      () => import('./Pages/Dashboard.jsx'),
 }
 
 createInertiaApp({
