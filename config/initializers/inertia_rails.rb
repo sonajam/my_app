@@ -1,3 +1,3 @@
 InertiaRails.configure do |config|
-  config.layout = 'application'
+  config.layout = "application"
 end

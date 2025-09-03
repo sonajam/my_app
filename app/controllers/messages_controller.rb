@@ -34,7 +34,7 @@ class MessagesController < ApplicationController
     # This ensures one-time access even on race conditions
     message.update!(viewed_at: Time.current)
 
-    # Only the encrypted part is sent to the server 
+    # Only the encrypted part is sent to the server
     # The key never touches the server
     render inertia: "Messages/View", props: { encrypted_content: message.encrypted_content }
   end
